@@ -1,0 +1,6 @@
+Stock Portfolio Summary
+=======================
+TSLA: 5 shares × $250 = $1250
+AMZN: 6 shares × $130 = $780
+
+Total Investment: $2030
